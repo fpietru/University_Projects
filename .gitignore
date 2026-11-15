@@ -97,9 +97,6 @@ vignettes/*.pdf
 # R package: bookdown caching files
 /*_files/
 
-# Datasets
-*.csv
-
 # Python virtual environment
 venv/
 .venv/
